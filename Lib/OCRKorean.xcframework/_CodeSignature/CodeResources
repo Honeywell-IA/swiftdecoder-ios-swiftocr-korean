@@ -4,9 +4,9 @@
 <dict>
 	<key>files</key>
 	<dict>
-		<key>ios-arm64/OCRKorean.framework/.DS_Store</key>
+		<key>.DS_Store</key>
 		<data>
-		iNl+OnNJ1p7OQCJ4b/gD6QXdIQM=
+		6MReWOGHTDEed55BaT/2pdkFX4I=
 		</data>
 		<key>ios-arm64/OCRKorean.framework/FBLPromises_Privacy.bundle/Info.plist</key>
 		<data>
